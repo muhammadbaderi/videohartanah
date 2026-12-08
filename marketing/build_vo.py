@@ -27,7 +27,7 @@ MUSIC = (HERE / "../video/assets/audio/music-bed.mp3").resolve()
 OUT = HERE / "build" / "vo"
 RENDER = HERE / "renders" / "marketing-vo.mp4"
 
-TEMPO = 1.06        # VO read a touch faster for an ad
+TEMPO = 1.03        # casual read: only a touch faster
 GAP = 0.22          # silence between script sections
 LEAD = 0.12         # first word at 0.12 s
 HOLD = 1.7          # end card after the last word

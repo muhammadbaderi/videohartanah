@@ -47,12 +47,12 @@ TikTok: keep phone numbers and WhatsApp links out of the video and the caption; 
 - **BILIK STUDY**: it's a room with a desk (no bed in the shot). If it's actually bedroom 2/3, change the label in `labels.py`.
 - The house has been decorated (a show unit?). Make sure the VO doesn't promise furniture or cabinets unless they're included.
 
-## VO version: `marketing-vo.mp4` (47.4 s)
+## VO version: `marketing-vo.mp4` (50.5 s)
 
-The owner's script, read by ElevenLabs (voice **Mad Serious**, `eleven_v4`, Malay) and laid to picture:
+The owner's script, read by ElevenLabs in a casual tone (voice **Suara sendiri (videohartanah)**, the owner's own casual-BM clone; `eleven_v4`, stability 0.4, style 0.3) and laid to picture:
 the shots are re-timed to the voice, and every fact card appears on the word that says it.
 Audio: VO −16 LUFS, music ducked ~10 dB under it, 25 SFX (whoosh/pop/ping/click/sparkle, Pixabay),
-master −14.3 LUFS, peak −1.3 dB.
+master −14.1 LUFS, peak −1.4 dB. (First take used "Mad Serious"; too formal.)
 
 | Time | VO section | On screen | Clip |
 |---|---|---|---|

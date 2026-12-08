@@ -16,9 +16,10 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "vo"
-VOICE_ID = "SZ0xfPd6MASL0W36QxnX"   # "Mad Serious" (owner's cloned voice)
+VOICE_ID = "graVYRgsElnbev50WXQ2"   # "Suara sendiri (videohartanah)": owner's voice, casual BM
 MODEL_ID = "eleven_v4"
-SETTINGS = {"stability": 0.6, "similarity_boost": 0.8, "use_speaker_boost": True}
+# casual read: lower stability = looser, more natural intonation; a little style
+SETTINGS = {"stability": 0.4, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True}
 
 # The owner's script, word for word; only numbers/acronyms are spelled for speech.
 SECTIONS = [
