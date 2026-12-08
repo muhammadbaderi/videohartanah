@@ -1,0 +1,23 @@
+{
+  "_comment": "Compact marketing cut, no voice (the owner records the VO). Times are SOURCE seconds in each clip. beats = shot length on the music grid; speed is derived from (out - in) / shot length. layers = [label png, seconds into the shot].",
+  "fps": 30,
+  "music": {
+    "file": "../video/assets/audio/music-bed.mp3",
+    "beat_period": 0.47628,
+    "start": 54.772,
+    "end": 83.4,
+    "lufs": -18
+  },
+  "shots": [
+    {"id": "hook",    "clip": "IMG_1596", "in": 0.2, "out": 3.9, "beats": 6, "layers": [["hook1", 0.08], ["hook2", 0.38]]},
+    {"id": "tamu",    "clip": "IMG_1595", "in": 0.0, "out": 3.4, "beats": 5, "layers": [["tamu", 0.10]]},
+    {"id": "makan",   "clip": "IMG_1589", "in": 0.4, "out": 4.8, "beats": 5, "layers": [["makan", 0.10]]},
+    {"id": "dapur",   "clip": "IMG_1588", "in": 0.0, "out": 5.3, "beats": 6, "layers": [["dapur", 0.10]]},
+    {"id": "utama",   "clip": "IMG_1599", "in": 0.0, "out": 4.1, "beats": 5, "layers": [["utama", 0.10]]},
+    {"id": "mandi",   "clip": "IMG_1586", "in": 3.3, "out": 6.8, "beats": 5, "layers": [["mandi", 0.10]]},
+    {"id": "study",   "clip": "IMG_1590", "in": 0.6, "out": 3.7, "beats": 4, "layers": [["study", 0.08]]},
+    {"id": "loft",    "clip": "IMG_1591", "in": 0.0, "out": 6.1, "beats": 8, "layers": [["loft", 0.45]]},
+    {"id": "loftbed", "clip": "IMG_1592", "in": 2.0, "out": 7.6, "beats": 8, "layers": [["loftbed", 0.10]]}
+  ],
+  "end": {"id": "cta", "clip": "IMG_1585", "in": 0.0, "out": 3.4, "layers": [["cta1", 0.30], ["cta2", 0.62], ["cta3", 0.90]]}
+}
