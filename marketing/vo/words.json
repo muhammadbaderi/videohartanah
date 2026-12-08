@@ -1,0 +1,552 @@
+{
+ "01_hook": {
+  "text": "Tengah cari rumah sendiri sekitar Kapar, Klang?",
+  "words": [
+   {
+    "t": "Tengah",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "t": "cari",
+    "s": 0.32,
+    "e": 0.48
+   },
+   {
+    "t": "rumah",
+    "s": 0.56,
+    "e": 0.8
+   },
+   {
+    "t": "sendiri",
+    "s": 0.92,
+    "e": 1.28
+   },
+   {
+    "t": "sekitar",
+    "s": 1.44,
+    "e": 2.0
+   },
+   {
+    "t": "Kapar,",
+    "s": 2.16,
+    "e": 2.8
+   },
+   {
+    "t": "Klang?",
+    "s": 2.88,
+    "e": 3.36
+   }
+  ]
+ },
+ "02_projek": {
+  "text": "Haa, ada projek rumah teres setingkat baru di Kampung Perepat, Kapar!",
+  "words": [
+   {
+    "t": "Haa,",
+    "s": 0.0,
+    "e": 0.8
+   },
+   {
+    "t": "ada",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "t": "projek",
+    "s": 1.12,
+    "e": 1.44
+   },
+   {
+    "t": "rumah",
+    "s": 1.52,
+    "e": 1.68
+   },
+   {
+    "t": "teres",
+    "s": 1.76,
+    "e": 2.0
+   },
+   {
+    "t": "setingkat",
+    "s": 2.08,
+    "e": 2.48
+   },
+   {
+    "t": "baru",
+    "s": 2.56,
+    "e": 2.96
+   },
+   {
+    "t": "di",
+    "s": 3.04,
+    "e": 3.12
+   },
+   {
+    "t": "Kampung",
+    "s": 3.2,
+    "e": 3.44
+   },
+   {
+    "t": "Perepat,",
+    "s": 3.52,
+    "e": 3.947
+   },
+   {
+    "t": "Kapar!",
+    "s": 3.973,
+    "e": 4.88
+   }
+  ]
+ },
+ "03_harga": {
+  "text": "Harga bermula tiga ratus enam puluh ribu ringgit sahaja. Booking pun seratus ringgit je!",
+  "words": [
+   {
+    "t": "Harga",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "t": "bermula",
+    "s": 0.48,
+    "e": 0.88
+   },
+   {
+    "t": "tiga",
+    "s": 0.96,
+    "e": 1.2
+   },
+   {
+    "t": "ratus",
+    "s": 1.28,
+    "e": 1.6
+   },
+   {
+    "t": "enam",
+    "s": 1.76,
+    "e": 1.92
+   },
+   {
+    "t": "puluh",
+    "s": 2.0,
+    "e": 2.16
+   },
+   {
+    "t": "ribu",
+    "s": 2.24,
+    "e": 2.44
+   },
+   {
+    "t": "ringgit",
+    "s": 2.48,
+    "e": 2.88
+   },
+   {
+    "t": "sahaja.",
+    "s": 2.96,
+    "e": 3.76
+   },
+   {
+    "t": "Booking",
+    "s": 3.84,
+    "e": 4.24
+   },
+   {
+    "t": "pun",
+    "s": 4.32,
+    "e": 4.48
+   },
+   {
+    "t": "seratus",
+    "s": 4.56,
+    "e": 4.96
+   },
+   {
+    "t": "ringgit",
+    "s": 5.04,
+    "e": 5.44
+   },
+   {
+    "t": "je!",
+    "s": 5.52,
+    "e": 6.16
+   }
+  ]
+ },
+ "04_spek": {
+  "text": "Rumah ni ada tiga bilik tidur, dua bilik air, dengan keluasan tanah dua puluh kali enam puluh kaki persegi.",
+  "words": [
+   {
+    "t": "Rumah",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "t": "ni",
+    "s": 0.4,
+    "e": 0.64
+   },
+   {
+    "t": "ada",
+    "s": 0.72,
+    "e": 0.96
+   },
+   {
+    "t": "tiga",
+    "s": 1.0,
+    "e": 1.28
+   },
+   {
+    "t": "bilik",
+    "s": 1.36,
+    "e": 1.6
+   },
+   {
+    "t": "tidur,",
+    "s": 1.72,
+    "e": 2.28
+   },
+   {
+    "t": "dua",
+    "s": 2.32,
+    "e": 2.56
+   },
+   {
+    "t": "bilik",
+    "s": 2.64,
+    "e": 2.88
+   },
+   {
+    "t": "air,",
+    "s": 2.96,
+    "e": 3.5
+   },
+   {
+    "t": "dengan",
+    "s": 3.56,
+    "e": 3.68
+   },
+   {
+    "t": "keluasan",
+    "s": 3.72,
+    "e": 4.08
+   },
+   {
+    "t": "tanah",
+    "s": 4.16,
+    "e": 4.56
+   },
+   {
+    "t": "dua",
+    "s": 4.64,
+    "e": 4.8
+   },
+   {
+    "t": "puluh",
+    "s": 4.88,
+    "e": 5.2
+   },
+   {
+    "t": "kali",
+    "s": 5.28,
+    "e": 5.52
+   },
+   {
+    "t": "enam",
+    "s": 5.68,
+    "e": 5.92
+   },
+   {
+    "t": "puluh",
+    "s": 5.973,
+    "e": 6.24
+   },
+   {
+    "t": "kaki",
+    "s": 6.28,
+    "e": 6.56
+   },
+   {
+    "t": "persegi.",
+    "s": 6.72,
+    "e": 7.6
+   }
+  ]
+ },
+ "05_promo": {
+  "text": "Lagi menarik, S.P.A. fee percuma dan M.O.T. fee percuma untuk pembeli rumah pertama!",
+  "words": [
+   {
+    "t": "Lagi",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "t": "menarik,",
+    "s": 0.32,
+    "e": 1.04
+   },
+   {
+    "t": "S.P.A.",
+    "s": 1.2,
+    "e": 1.68
+   },
+   {
+    "t": "fee",
+    "s": 1.76,
+    "e": 1.92
+   },
+   {
+    "t": "percuma",
+    "s": 2.0,
+    "e": 2.56
+   },
+   {
+    "t": "dan",
+    "s": 2.64,
+    "e": 2.88
+   },
+   {
+    "t": "M.O.T.",
+    "s": 3.04,
+    "e": 3.52
+   },
+   {
+    "t": "fee",
+    "s": 3.6,
+    "e": 3.76
+   },
+   {
+    "t": "percuma",
+    "s": 3.84,
+    "e": 4.4
+   },
+   {
+    "t": "untuk",
+    "s": 4.48,
+    "e": 4.72
+   },
+   {
+    "t": "pembeli",
+    "s": 4.773,
+    "e": 5.04
+   },
+   {
+    "t": "rumah",
+    "s": 5.12,
+    "e": 5.36
+   },
+   {
+    "t": "pertama!",
+    "s": 5.48,
+    "e": 6.4
+   }
+  ]
+ },
+ "06_lokasi": {
+  "text": "Lokasi pun strategik, dekat dengan sekolah, masjid, Econsave dan akses ke W.C.E., Shapadu serta LATAR.",
+  "words": [
+   {
+    "t": "Lokasi",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "t": "pun",
+    "s": 0.64,
+    "e": 0.8
+   },
+   {
+    "t": "strategik,",
+    "s": 0.88,
+    "e": 1.84
+   },
+   {
+    "t": "dekat",
+    "s": 1.96,
+    "e": 2.16
+   },
+   {
+    "t": "dengan",
+    "s": 2.24,
+    "e": 2.4
+   },
+   {
+    "t": "sekolah,",
+    "s": 2.48,
+    "e": 3.2
+   },
+   {
+    "t": "masjid,",
+    "s": 3.36,
+    "e": 4.0
+   },
+   {
+    "t": "Econsave",
+    "s": 4.08,
+    "e": 4.72
+   },
+   {
+    "t": "dan",
+    "s": 4.8,
+    "e": 4.96
+   },
+   {
+    "t": "akses",
+    "s": 5.04,
+    "e": 5.52
+   },
+   {
+    "t": "ke",
+    "s": 5.6,
+    "e": 5.68
+   },
+   {
+    "t": "W.C.E.,",
+    "s": 5.92,
+    "e": 6.72
+   },
+   {
+    "t": "Shapadu",
+    "s": 6.8,
+    "e": 7.36
+   },
+   {
+    "t": "serta",
+    "s": 7.44,
+    "e": 7.84
+   },
+   {
+    "t": "LATAR.",
+    "s": 8.0,
+    "e": 8.48
+   }
+  ]
+ },
+ "07_siap": {
+  "text": "Projek dijangka siap hujung tahun dua ribu dua puluh enam.",
+  "words": [
+   {
+    "t": "Projek",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "t": "dijangka",
+    "s": 0.44,
+    "e": 0.88
+   },
+   {
+    "t": "siap",
+    "s": 0.96,
+    "e": 1.28
+   },
+   {
+    "t": "hujung",
+    "s": 1.32,
+    "e": 1.68
+   },
+   {
+    "t": "tahun",
+    "s": 1.88,
+    "e": 2.08
+   },
+   {
+    "t": "dua",
+    "s": 2.16,
+    "e": 2.28
+   },
+   {
+    "t": "ribu",
+    "s": 2.32,
+    "e": 2.64
+   },
+   {
+    "t": "dua",
+    "s": 2.72,
+    "e": 2.84
+   },
+   {
+    "t": "puluh",
+    "s": 2.88,
+    "e": 3.04
+   },
+   {
+    "t": "enam.",
+    "s": 3.12,
+    "e": 3.84
+   }
+  ]
+ },
+ "08_cta": {
+  "text": "Nak tahu lebih lanjut atau nak daftar? Tekan WhatsApp sekarang. Jangan lepaskan peluang!",
+  "words": [
+   {
+    "t": "Nak",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "t": "tahu",
+    "s": 0.24,
+    "e": 0.48
+   },
+   {
+    "t": "lebih",
+    "s": 0.52,
+    "e": 0.72
+   },
+   {
+    "t": "lanjut",
+    "s": 0.84,
+    "e": 1.2
+   },
+   {
+    "t": "atau",
+    "s": 1.32,
+    "e": 1.52
+   },
+   {
+    "t": "nak",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "t": "daftar?",
+    "s": 1.76,
+    "e": 2.56
+   },
+   {
+    "t": "Tekan",
+    "s": 2.68,
+    "e": 2.96
+   },
+   {
+    "t": "WhatsApp",
+    "s": 3.16,
+    "e": 3.36
+   },
+   {
+    "t": "sekarang.",
+    "s": 3.44,
+    "e": 4.32
+   },
+   {
+    "t": "Jangan",
+    "s": 4.36,
+    "e": 4.64
+   },
+   {
+    "t": "lepaskan",
+    "s": 4.76,
+    "e": 5.12
+   },
+   {
+    "t": "peluang!",
+    "s": 5.2,
+    "e": 5.92
+   }
+  ]
+ }
+}

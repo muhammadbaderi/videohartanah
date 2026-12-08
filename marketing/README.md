@@ -47,7 +47,35 @@ TikTok: keep phone numbers and WhatsApp links out of the video and the caption; 
 - **BILIK STUDY**: it's a room with a desk (no bed in the shot). If it's actually bedroom 2/3, change the label in `labels.py`.
 - The house has been decorated (a show unit?). Make sure the VO doesn't promise furniture or cabinets unless they're included.
 
-## Rebuild
+## VO version: `marketing-vo.mp4` (47.4 s)
+
+The owner's script, read by ElevenLabs (voice **Mad Serious**, `eleven_v4`, Malay) and laid to picture:
+the shots are re-timed to the voice, and every fact card appears on the word that says it.
+Audio: VO −16 LUFS, music ducked ~10 dB under it, 25 SFX (whoosh/pop/ping/click/sparkle, Pixabay),
+master −14.3 LUFS, peak −1.3 dB.
+
+| Time | VO section | On screen | Clip |
+|---|---|---|---|
+| 0.0 – 3.4 | Tengah cari rumah sendiri sekitar Kapar, Klang? | CARI RUMAH SENDIRI / KAPAR, KLANG? | IMG_1596 |
+| 3.4 – 8.3 | Haa, ada projek rumah teres setingkat baru di Kampung Perepat, Kapar! | PROJEK BARU · TERES SETINGKAT · 📍 KAMPUNG PEREPAT, KAPAR | IMG_1585, IMG_1595 |
+| 8.3 – 14.4 | Harga bermula RM360 ribu sahaja. Booking pun RM100 je! | HARGA BERMULA **RM360K** (counts up) · SAHAJA · BOOKING RM100 JE! | IMG_1589, IMG_1588 |
+| 14.4 – 21.7 | 3 bilik tidur, 2 bilik air, tanah 20 kali 60 kaki persegi | Tiles: 3 BILIK TIDUR · 2 BILIK AIR · 20×60 KELUASAN TANAH | IMG_1599, IMG_1586, IMG_1590 |
+| 21.7 – 28.0 | SPA fee dan MOT fee percuma untuk pembeli rumah pertama | SPA FEE / MOT FEE + PERCUMA · *untuk pembeli rumah pertama | IMG_1591 |
+| 28.0 – 36.2 | Lokasi strategik… sekolah, masjid, Econsave, WCE, Shapadu, LATAR | LOKASI STRATEGIK panel; each item ticks on its word | IMG_1592 |
+| 36.2 – 40.1 | Projek dijangka siap hujung tahun 2026 | DIJANGKA SIAP · HUJUNG 2026 | IMG_1586 |
+| 40.1 – 47.4 | Nak tahu lebih lanjut… Tekan WhatsApp sekarang… | End card: question, green WHATSAPP SEKARANG button, JANGAN LEPASKAN PELUANG! | IMG_1596 (blurred) |
+
+```bash
+python3 -I marketing/vo.py              # VO + word timings -> marketing/vo/ (committed; costs credits)
+python3 -I marketing/vo.py 02_projek    # redo one section
+python3 -I marketing/build_vo.py /path/to/clips             # full render
+python3 -I marketing/build_vo.py /path/to/clips --stills 3 20 44   # check frames
+```
+
+Script text is in `vo.py` (numbers spelled out for speech: "tiga ratus enam puluh ribu ringgit", "S.P.A.").
+Text, layout and timings are in `build_vo.py` (`elements()` for cards, `shots()` for the cut).
+
+## Rebuild (silent cut)
 
 ```bash
 pip install pillow                     # labels
